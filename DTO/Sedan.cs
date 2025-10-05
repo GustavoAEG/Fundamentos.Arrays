@@ -6,10 +6,11 @@ using System.Threading.Tasks;
 
 namespace Fundamentos.Arrays.DTO
 {
-    public class Produto
+    class Sedan : Vehicle
     {
-        public string Nome { get; set; } 
-        public double Preco { get; set; } 
+        public Sedan(double speed) : base(speed)
+        {
+            Wheels = 4;
+        }
     }
-
 }

@@ -1,29 +1,19 @@
-﻿using System.Numerics;
-using Fundamentos.Arrays.DTO;
+﻿using Fundamentos.Arrays.DTO;
+using System;
 
 
+Console.WriteLine("=== Inheritance demo ===");
 
-Produto[] produto = new Produto[]
-{
-new Produto { Nome = "Blusa", Preco = 20.0 },
-new Produto { Nome = "Calça", Preco = 200.0 },
-new Produto { Nome = "Cinto", Preco = 20.0 }
+var citySedan = new Sedan(80);
+Console.WriteLine($"Sedan -> Plate: {citySedan.LicensePlate}, Speed: {citySedan.Speed}, Wheels: {citySedan.Wheels}");
+citySedan.SpeedUp();
+Console.WriteLine($"Sedan after SpeedUp: {citySedan.Speed}");
+citySedan.Honk();
 
-};
+var heavyTruck = new Truck(60, 500);
+Console.WriteLine($"Truck -> Plate: {heavyTruck.LicensePlate}, Speed: {heavyTruck.Speed}, Wheels: {heavyTruck.Wheels}");
+heavyTruck.SpeedUp();
+Console.WriteLine($"Truck after SpeedUp: {heavyTruck.Speed}");
+heavyTruck.Honk();
 
-foreach(var p in produto)
-{
-    if(p.Preco > 100.0)
-    Console.WriteLine(p.Nome + " " + p.Preco);
-}
-
-//foreach (double preco in Precos)
-//{
-//    var DescontoIndividual= preco * 0.10;
-//    var PrecoComDesconto = preco - DescontoIndividual;
-
-//    Console.WriteLine("Preco sem desconto" + " " + preco);
-
-//    Console.WriteLine("Preco com desconto" + " " + PrecoComDesconto);
-
-//}
+Console.WriteLine("Done!");
